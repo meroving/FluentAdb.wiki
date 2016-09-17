@@ -1,6 +1,7 @@
 ## Introduction
 ## Sample code
-`var adb = Adb.Get("..\\..\\..\\adb\\adb.exe");
+ ```c#
+ var adb = Adb.Get("..\\..\\..\\adb\\adb.exe");
  var devices = await adb.GetDevices(cancellationToken);
  var deviceInfo = devices.FirstOrDefault(d => d.State == DeviceState.Online);
  if (deviceInfo == null)
@@ -11,7 +12,8 @@
  var targetAdb = adb.Target(deviceInfo.SerialNumber);
  var model = await targetAdb.Shell.GetProperty("ro.product.model", cancellationToken);
  var manufacturer = await targetAdb.Shell.GetProperty("ro.product.manufacturer", cancellationToken);
- var result = await targetAdb.Install(apkFilePath, InstallOptions.ReinstallKeepingData, cancellationToken);`
+ var result = await targetAdb.Install(apkFilePath, InstallOptions.ReinstallKeepingData, cancellationToken);
+ ```
 ## Getting started
 [[Initializing ADB|adb-initialize]]
 ## FAQ
