@@ -1,6 +1,6 @@
 ## Introduction
 This library provides simple asynchronous C# interface to [Android Debug Bridge](https://developer.android.com/studio/command-line/adb.html). It provide almost all functionality that has ADB, including:
-* Get and set parameters
+* Get and set properties
 * Install and manage applications
 * Push and pull files
 * Read device services
