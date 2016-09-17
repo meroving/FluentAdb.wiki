@@ -19,8 +19,10 @@ This library provides simple asynchronous C# interface to [Android Debug Bridge]
 [[Initializing ADB|adb-initialize]]
 ## FAQ
 * **Where i can get the last release of library?**
+
 You can get it from [NuGet store](https://www.nuget.org/packages/FluentAdb) or you can get dlls from [release page](https://github.com/meroving/FluentAdb/releases)
 * **Why library needs System.Reactive.Linq as NuGet dependency?**
+
 Reactive Extensions are used for Logcat representation. 
 
 ## See also
