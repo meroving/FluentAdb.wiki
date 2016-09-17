@@ -1,4 +1,6 @@
 ## Introduction
+This library provides simple asynchronous C# interface to [Android Debug Bridge](https://developer.android.com/studio/command-line/adb.html). It provide almost all functionality, that has ADB.
+ 
 ## Sample code
  ```c#
  var adb = Adb.Get("..\\..\\..\\adb\\adb.exe");
