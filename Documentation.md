@@ -18,7 +18,9 @@ This library provides simple asynchronous C# interface to [Android Debug Bridge]
 ## Getting started
 [[Initializing ADB|adb-initialize]]
 
-[[## Reference |reference]]
+## Reference
+[[Reference|reference]]
+
 ## FAQ
 * **Where i can get the last release of library?**
 
