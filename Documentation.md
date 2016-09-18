@@ -7,7 +7,7 @@ This library provides simple asynchronous C# interface to [Android Debug Bridge]
  
 ## Sample code
  ```c#
- var adb = Adb.Get("..\\..\\..\\adb\\adb.exe");
+ var adb = Adb.New("..\\..\\..\\adb\\adb.exe");
  var devices = await adb.GetDevices(cancellationToken);
  var deviceInfo = devices.FirstOrDefault(d => d.State == DeviceState.Online);
  var targetAdb = adb.Target(deviceInfo.SerialNumber);
@@ -17,6 +17,8 @@ This library provides simple asynchronous C# interface to [Android Debug Bridge]
  ```
 ## Getting started
 [[Initializing ADB|adb-initialize]]
+
+[[## Reference |reference]]
 ## FAQ
 * **Where i can get the last release of library?**
 
